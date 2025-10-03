@@ -1,0 +1,26 @@
+﻿<Window x:Class="dop_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:dop_2"
+        xmlns:oxy="http://oxyplot.org/wpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.Resources >
+        <RoutedCommand x:Key="CheckControlsCommand" />
+    </Window.Resources>
+    <Window.CommandBindings>
+        <CommandBinding Command="{StaticResource CheckControlsCommand}"
+                CanExecute="CheckControls_CanExecute"
+                Executed="ButtonClickDraw"/>
+    </Window.CommandBindings>
+    <Grid>
+        <TextBlock FontSize="13" HorizontalAlignment="Left" Margin="23,20,0,0" TextWrapping="Wrap" Text="a" VerticalAlignment="Top"/>
+        <TextBox Name="a" HorizontalAlignment="Left" Margin="23,49,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <TextBlock FontSize="13" HorizontalAlignment="Left" Margin="188,20,0,0" TextWrapping="Wrap" Text="b" VerticalAlignment="Top"/>
+        <TextBox Name="b" HorizontalAlignment="Left" Margin="188,49,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Draw" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="23,87,0,0" Command="{StaticResource CheckControlsCommand}" RenderTransformOrigin="0.593,-0.359" Width="60"/>
+        <oxy:PlotView Name="Plot" Model="{Binding mainTestData.plotModel.plotModel}" Grid.Column="0" Margin="192,97,165,138"/>
+    </Grid>
+</Window>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "9yRF229av+7+u7vZz2WFRVKIGj4rt1tq0neKkQcNWuIORd4ZK14v7sGFYAxZwsikJY15kVOAqNNIvhOje/PbFA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KORCH\\source\\repos\\sharp_3\\dop_2\\dop_2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KORCH\\.nuget\\packages\\oxyplot.core\\2.1.2\\oxyplot.core.2.1.2.nupkg.sha512",
+    "C:\\Users\\KORCH\\.nuget\\packages\\oxyplot.wpf\\2.1.2\\oxyplot.wpf.2.1.2.nupkg.sha512",
+    "C:\\Users\\KORCH\\.nuget\\packages\\oxyplot.wpf.shared\\2.1.2\\oxyplot.wpf.shared.2.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}
